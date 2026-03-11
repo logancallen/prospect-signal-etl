@@ -1,0 +1,8 @@
+[build]
+builder = "DOCKERFILE"
+dockerfilePath = "Dockerfile"
+
+[deploy]
+startCommand = "node index.js --run"
+# Run every Saturday at 6am CT (11:00 UTC) — after RRC updates PDQ dump
+cronSchedule = "0 11 * * 6"
